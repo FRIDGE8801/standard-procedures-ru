@@ -4,7 +4,7 @@
 
 ## Установка (Windows)
 
-1. Закройте игру. Скачайте `StandardProceduresRU-Setup.exe` из Assets последнего релиза (или ZIP с установщиком).
+1. Закройте игру. Скачайте установщик EXE по ссылке в разделе [«Скачать»](#скачать) ниже.
 2. Запустите графический установщик, нажмите «Обзор…», выберите папку с `Standard_Procedures.exe` и `Standard_Procedures.pck`, затем «Установить». Выбор папки работает независимо от Steam.
 3. Запустите игру. Язык можно поменять в настройках, выбрав «Русский» или «English». Некоторые уже отображаемые динамические сообщения могут потребовать переоткрытия меню.
 
@@ -39,3 +39,11 @@ SPRussianLanguage="*C:/Путь к игре/StandardProceduresRU/language_select
 - Обновления игры могут изменять тексты и структуру меню. Если перевод пропал или интерфейс сломался, отключите русификатор и сообщите версию игры, экран и проблемную строку.
 - Здесь нет архивов, моделей, звуков, исполняемых файлов или скриптов самой игры. Только словарь, собственный переключатель языка и вспомогательные файлы.
 - Zel Terminal Mono is an independent Cyrillic derivative of VT323 (SIL OFL 1.1); the font notice and license are included in payload. Original source: https://github.com/google/fonts/tree/main/ofl/vt323. Standard Procedures принадлежит Hipton. Этот проект не связан с разработчиками игры.
+
+## Скачать
+
+### [⬇️ StandardProceduresRU-Setup.exe](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.1-beta/StandardProceduresRU-Setup.exe)
+
+Графический установщик v0.1.1-beta — 291 КБ. Нажмите на ссылку, выберите папку игры и установите перевод. Скачивать исходники проекта не нужно.
+
+[ZIP-архив с установщиком](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.1-beta/Standard-Procedures-RU-v0.1.1-beta.zip)
