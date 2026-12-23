@@ -67,7 +67,7 @@ namespace SPRussianInstaller
                 Font = new Font("Segoe UI", 10);
                 BackColor = Color.FromArgb(248, 249, 250);
                 var title = new Label { Text = "Русификатор Standard Procedures", Font = new Font("Segoe UI", 17, FontStyle.Bold), Location = new Point(24,18), AutoSize = true };
-                var subtitle = new Label { Text = "1000 строк  •  Русский / English  •  v0.1.1-beta", Location = new Point(26,56), AutoSize = true, ForeColor = Color.DimGray };
+                var subtitle = new Label { Text = "1541 строк  •  Русский / English  •  v0.1.2-beta", Location = new Point(26,56), AutoSize = true, ForeColor = Color.DimGray };
                 var directions = new Label { Text = "Выбери папку игры (с файлами EXE и PCK):", Location = new Point(26,96), AutoSize = true };
                 path = new TextBox { Location = new Point(26,123), Size = new Size(438,28), Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right };
                 var browse = new Button { Text = "Обзор…", Location = new Point(474,121), Size = new Size(100,31), Anchor = AnchorStyles.Top | AnchorStyles.Right };

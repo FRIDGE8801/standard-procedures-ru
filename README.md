@@ -1,6 +1,6 @@
 # Standard Procedures — русский язык
 
-Неофициальный русификатор на базе стандартной системы переводов Godot. **Предварительная версия (beta)**: 1000 строк, включая меню, настройки, подсказки, предметы, игровые режимы и газеты. Покрытие фактического игрового интерфейса уточняется тестированием.
+Неофициальный русификатор на базе стандартной системы переводов Godot. **Предварительная версия (beta)**: 1541 строк, включая меню, настройки, подсказки, предметы, игровые режимы и газеты. Покрытие фактического игрового интерфейса уточняется тестированием.
 
 ## Установка (Windows)
 
@@ -42,8 +42,8 @@ SPRussianLanguage="*C:/Путь к игре/StandardProceduresRU/language_select
 
 ## Скачать
 
-### [⬇️ StandardProceduresRU-Setup.exe](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.1-beta/StandardProceduresRU-Setup.exe)
+### [⬇️ StandardProceduresRU-Setup.exe](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.2-beta/StandardProceduresRU-Setup.exe)
 
-Графический установщик v0.1.1-beta — 291 КБ. Нажмите на ссылку, выберите папку игры и установите перевод. Скачивать исходники проекта не нужно.
+Графический установщик v0.1.2-beta — 382 КБ. Нажмите на ссылку, выберите папку игры и установите перевод. Скачивать исходники проекта не нужно.
 
-[ZIP-архив с установщиком](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.1-beta/Standard-Procedures-RU-v0.1.1-beta.zip)
+[ZIP-архив с установщиком](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.2-beta/Standard-Procedures-RU-v0.1.2-beta.zip)
