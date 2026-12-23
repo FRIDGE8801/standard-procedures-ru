@@ -44,8 +44,8 @@ SPRussianLanguage="*C:/Путь к игре/StandardProceduresRU/language_select
 
 ## Скачать
 
-### [⬇️ StandardProceduresRU-Setup.exe](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.3-beta/StandardProceduresRU-Setup.exe)
+### [⬇️ StandardProceduresRU-Setup.exe](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.4-beta/StandardProceduresRU-Setup.exe)
 
-Графический установщик v0.1.3-beta — 390 КБ. Нажмите на ссылку, выберите папку игры и установите перевод. Скачивать исходники проекта не нужно.
+Графический установщик v0.1.4-beta — 392 КБ. Нажмите на ссылку, выберите папку игры и установите перевод. Скачивать исходники проекта не нужно.
 
-[ZIP-архив с установщиком](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.3-beta/Standard-Procedures-RU-v0.1.3-beta.zip)
+[ZIP-архив с установщиком](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.4-beta/Standard-Procedures-RU-v0.1.4-beta.zip)
