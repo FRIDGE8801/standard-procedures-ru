@@ -1,0 +1,13 @@
+# Never commit original game assets or local artifacts
+*.pck
+*.exe
+*.dll
+*.gdc
+*.scn
+*.ctex
+*.res
+*.save
+*.zip
+*.log
+.godot/
+__pycache__/
