@@ -8,6 +8,8 @@
 2. Запустите графический установщик, нажмите «Обзор…», выберите папку с `Standard_Procedures.exe` и `Standard_Procedures.pck`, затем «Установить». Выбор папки работает независимо от Steam.
 3. Запустите игру. Язык можно поменять в настройках, выбрав «Русский» или «English». Некоторые уже отображаемые динамические сообщения могут потребовать переоткрытия меню.
 
+При обновлении с предыдущей версии сначала нажмите «Удалить перевод» в установщике, затем «Установить». Ручную установку отключайте отдельно, не перезаписывая чужие настройки.
+
 Новый установщик не использует PowerShell и не требует изменения политик Windows. EXE не подписан сертификатом; Windows может показать предупреждение. Если запуск заблокирован, используйте ручную установку. Не отключайте антивирус и системные политики.
 
 Исходный код установщика — `installer/Program.cs`. Для сборки на Windows с установленным .NET Framework запустите `Build-Installer.cmd`. Старые PowerShell-скрипты оставлены для совместимости; при блокировке скачанного скрипта используйте новый EXE.
@@ -42,8 +44,8 @@ SPRussianLanguage="*C:/Путь к игре/StandardProceduresRU/language_select
 
 ## Скачать
 
-### [⬇️ StandardProceduresRU-Setup.exe](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.2-beta/StandardProceduresRU-Setup.exe)
+### [⬇️ StandardProceduresRU-Setup.exe](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.3-beta/StandardProceduresRU-Setup.exe)
 
-Графический установщик v0.1.2-beta — 382 КБ. Нажмите на ссылку, выберите папку игры и установите перевод. Скачивать исходники проекта не нужно.
+Графический установщик v0.1.3-beta — 390 КБ. Нажмите на ссылку, выберите папку игры и установите перевод. Скачивать исходники проекта не нужно.
 
-[ZIP-архив с установщиком](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.2-beta/Standard-Procedures-RU-v0.1.2-beta.zip)
+[ZIP-архив с установщиком](https://github.com/FRIDGE8801/standard-procedures-ru/releases/download/v0.1.3-beta/Standard-Procedures-RU-v0.1.3-beta.zip)

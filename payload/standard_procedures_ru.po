@@ -4213,7 +4213,7 @@ msgid "SHOTGUNNER"
 msgstr "ДРОБОВИК"
 
 msgid "SHOW BANNED PLAYERS"
-msgstr "ПОКАЗАТЬ ЗАБЛОКИРОВАННЫХ"
+msgstr "СПИСОК БАНОВ"
 
 msgid "Shower hall of the Okazavod factory."
 msgstr "Душевая завода «Оказавод»."
